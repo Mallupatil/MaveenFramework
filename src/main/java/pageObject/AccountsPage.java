@@ -16,4 +16,8 @@ public class AccountsPage {
 		Assert.assertEquals(expectedPageTitle, actualPageTitle);
 		System.out.println("PASS");	
 	}
+	
+	public void ex() {
+		
+	}
 }
