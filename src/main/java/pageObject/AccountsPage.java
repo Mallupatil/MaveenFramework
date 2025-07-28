@@ -18,6 +18,6 @@ public class AccountsPage {
 	}
 	
 	public void ex() {
-		
+		System.out.println("Account page commit and push chnages demo");
 	}
 }
