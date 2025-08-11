@@ -74,5 +74,11 @@ public class MyListeners implements ITestListener{
 		System.out.println("All the test cases executed successfully!");
 		extentTest.log(Status.INFO, "All the test cases executed successfully!");
 		extentReport.flush();
+	}
+
+	@Override
+	public void onTestFailedButWithinSuccessPercentage(ITestResult result) {
+		// TODO Auto-generated method stub
+		
 	}	
 }

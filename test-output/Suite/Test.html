@@ -55,11 +55,11 @@ function toggleAllBoxes() {
 <body>
 <h2 align='center'>Test</h2><table border='1' align="center">
 <tr>
-<td>Tests passed/Failed/Skipped:</td><td>8/4/0</td>
+<td>Tests passed/Failed/Skipped:</td><td>9/3/0</td>
 </tr><tr>
-<td>Started on:</td><td>Fri Jul 25 22:09:58 IST 2025</td>
+<td>Started on:</td><td>Mon Aug 11 17:02:10 IST 2025</td>
 </tr>
-<tr><td>Total time:</td><td>124 seconds (124844 ms)</td>
+<tr><td>Total time:</td><td>83 seconds (83624 ms)</td>
 </tr><tr>
 <td>Included groups:</td><td></td>
 </tr><tr>
@@ -70,232 +70,190 @@ function toggleAllBoxes() {
 <table width='100%' border='1' class='invocation-failed'>
 <tr><td colspan='4' align='center'><b>FAILED TESTS</b></td></tr>
 <tr><td><b>Test method</b></td>
-<td><b>Attribute(s)</b></td>
 <td width="30%"><b>Exception</b></td>
 <td width="10%"><b>Time (seconds)</b></td>
 <td><b>Instance</b></td>
 </tr>
-<tr>
-<td title='framework.MavenFrameworkBatch5.RegisterTest.registerWithAllTheDetailAlongWithSubscriptionYes()'><b>registerWithAllTheDetailAlongWithSubscriptionYes</b><br>Test class: framework.MavenFrameworkBatch5.RegisterTest</td>
-<td><div><pre>java.lang.AssertionError: FAIL - Registration has been Failed - success message not displayed expected [Account Has Been Created] but found [Your Account Has Been Created!]
-	at pageObject.RegisterPage.verifyRegistrationSuccessfulTextMessage(RegisterPage.java:62)
-	at framework.MavenFrameworkBatch5.RegisterTest.registerWithAllTheDetailAlongWithSubscriptionYes(RegisterTest.java:66)
-	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
-... Removed 30 stack frames</pre></div><a href='#' onClick='toggleBox("stack-trace666040998", this, "Click to show all stack frames", "Click to hide stack frames")'>Click to show all stack frames</a>
-<div class='stack-trace' id='stack-trace666040998'><pre>java.lang.AssertionError: FAIL - Registration has been Failed - success message not displayed expected [Account Has Been Created] but found [Your Account Has Been Created!]
-	at org.testng.Assert.fail(Assert.java:111)
-	at org.testng.Assert.failNotEquals(Assert.java:1578)
-	at org.testng.Assert.assertEqualsImpl(Assert.java:150)
-	at org.testng.Assert.assertEquals(Assert.java:132)
-	at org.testng.Assert.assertEquals(Assert.java:656)
-	at pageObject.RegisterPage.verifyRegistrationSuccessfulTextMessage(RegisterPage.java:62)
-	at framework.MavenFrameworkBatch5.RegisterTest.registerWithAllTheDetailAlongWithSubscriptionYes(RegisterTest.java:66)
-	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
-	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
-	at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
-	at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:686)
-	at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:230)
-	at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:63)
-	at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:992)
-	at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:203)
-	at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:154)
-	at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:134)
-	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
-	at org.testng.TestRunner.privateRun(TestRunner.java:739)
-	at org.testng.TestRunner.run(TestRunner.java:614)
-	at org.testng.SuiteRunner.runTest(SuiteRunner.java:421)
-	at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:413)
-	at org.testng.SuiteRunner.privateRun(SuiteRunner.java:373)
-	at org.testng.SuiteRunner.run(SuiteRunner.java:312)
-	at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
-	at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)
-	at org.testng.TestNG.runSuitesSequentially(TestNG.java:1274)
-	at org.testng.TestNG.runSuitesLocally(TestNG.java:1208)
-	at org.testng.TestNG.runSuites(TestNG.java:1112)
-	at org.testng.TestNG.run(TestNG.java:1079)
-	at org.testng.remote.AbstractRemoteTestNG.run(AbstractRemoteTestNG.java:115)
-	at org.testng.remote.RemoteTestNG.initAndRun(RemoteTestNG.java:293)
-	at org.testng.remote.RemoteTestNG.main(RemoteTestNG.java:91)
-</pre></div></td>
-<td>1</td>
-<td>framework.MavenFrameworkBatch5.RegisterTest@7d9d0818</td></tr>
-<tr>
-<td title='framework.MavenFrameworkBatch5.SearchTest.searchWithoutProvidingAnyProduct()'><b>searchWithoutProvidingAnyProduct</b><br>Test class: framework.MavenFrameworkBatch5.SearchTest</td>
-<td><div><pre>java.lang.AssertionError: null
-	at framework.MavenFrameworkBatch5.SearchTest.searchWithoutProvidingAnyProduct(SearchTest.java:51)
-	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
-... Removed 27 stack frames</pre></div><a href='#' onClick='toggleBox("stack-trace1953175805", this, "Click to show all stack frames", "Click to hide stack frames")'>Click to show all stack frames</a>
-<div class='stack-trace' id='stack-trace1953175805'><pre>java.lang.AssertionError: null
-	at org.testng.Assert.fail(Assert.java:111)
-	at org.testng.Assert.fail(Assert.java:116)
-	at framework.MavenFrameworkBatch5.SearchTest.searchWithoutProvidingAnyProduct(SearchTest.java:51)
-	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
-	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
-	at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
-	at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:686)
-	at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:230)
-	at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:63)
-	at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:992)
-	at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:203)
-	at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:154)
-	at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:134)
-	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
-	at org.testng.TestRunner.privateRun(TestRunner.java:739)
-	at org.testng.TestRunner.run(TestRunner.java:614)
-	at org.testng.SuiteRunner.runTest(SuiteRunner.java:421)
-	at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:413)
-	at org.testng.SuiteRunner.privateRun(SuiteRunner.java:373)
-	at org.testng.SuiteRunner.run(SuiteRunner.java:312)
-	at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
-	at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)
-	at org.testng.TestNG.runSuitesSequentially(TestNG.java:1274)
-	at org.testng.TestNG.runSuitesLocally(TestNG.java:1208)
-	at org.testng.TestNG.runSuites(TestNG.java:1112)
-	at org.testng.TestNG.run(TestNG.java:1079)
-	at org.testng.remote.AbstractRemoteTestNG.run(AbstractRemoteTestNG.java:115)
-	at org.testng.remote.RemoteTestNG.initAndRun(RemoteTestNG.java:293)
-	at org.testng.remote.RemoteTestNG.main(RemoteTestNG.java:91)
-</pre></div></td>
-<td>1</td>
-<td>framework.MavenFrameworkBatch5.SearchTest@74d1dc36</td></tr>
-<tr>
-<td title='framework.MavenFrameworkBatch5.RegisterTest.registerWithMandatoryDetail()'><b>registerWithMandatoryDetail</b><br>Test class: framework.MavenFrameworkBatch5.RegisterTest</td>
-<td><div><pre>java.lang.AssertionError: FAIL - Registration has been Failed - success message not displayed expected [Account Has Been Created] but found [Your Account Has Been Created!]
-	at pageObject.RegisterPage.verifyRegistrationSuccessfulTextMessage(RegisterPage.java:62)
-	at framework.MavenFrameworkBatch5.RegisterTest.registerWithMandatoryDetail(RegisterTest.java:47)
-	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
-... Removed 30 stack frames</pre></div><a href='#' onClick='toggleBox("stack-trace1913386579", this, "Click to show all stack frames", "Click to hide stack frames")'>Click to show all stack frames</a>
-<div class='stack-trace' id='stack-trace1913386579'><pre>java.lang.AssertionError: FAIL - Registration has been Failed - success message not displayed expected [Account Has Been Created] but found [Your Account Has Been Created!]
-	at org.testng.Assert.fail(Assert.java:111)
-	at org.testng.Assert.failNotEquals(Assert.java:1578)
-	at org.testng.Assert.assertEqualsImpl(Assert.java:150)
-	at org.testng.Assert.assertEquals(Assert.java:132)
-	at org.testng.Assert.assertEquals(Assert.java:656)
-	at pageObject.RegisterPage.verifyRegistrationSuccessfulTextMessage(RegisterPage.java:62)
-	at framework.MavenFrameworkBatch5.RegisterTest.registerWithMandatoryDetail(RegisterTest.java:47)
-	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
-	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
-	at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
-	at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:686)
-	at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:230)
-	at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:63)
-	at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:992)
-	at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:203)
-	at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:154)
-	at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:134)
-	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
-	at org.testng.TestRunner.privateRun(TestRunner.java:739)
-	at org.testng.TestRunner.run(TestRunner.java:614)
-	at org.testng.SuiteRunner.runTest(SuiteRunner.java:421)
-	at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:413)
-	at org.testng.SuiteRunner.privateRun(SuiteRunner.java:373)
-	at org.testng.SuiteRunner.run(SuiteRunner.java:312)
-	at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
-	at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)
-	at org.testng.TestNG.runSuitesSequentially(TestNG.java:1274)
-	at org.testng.TestNG.runSuitesLocally(TestNG.java:1208)
-	at org.testng.TestNG.runSuites(TestNG.java:1112)
-	at org.testng.TestNG.run(TestNG.java:1079)
-	at org.testng.remote.AbstractRemoteTestNG.run(AbstractRemoteTestNG.java:115)
-	at org.testng.remote.RemoteTestNG.initAndRun(RemoteTestNG.java:293)
-	at org.testng.remote.RemoteTestNG.main(RemoteTestNG.java:91)
-</pre></div></td>
-<td>1</td>
-<td>framework.MavenFrameworkBatch5.RegisterTest@7d9d0818</td></tr>
 <tr>
 <td title='framework.MavenFrameworkBatch5.LoginTest.loginWithValidEmailAndValidPassword()'><b>loginWithValidEmailAndValidPassword</b><br>Test class: framework.MavenFrameworkBatch5.LoginTest</td>
 <td><div><pre>java.lang.AssertionError: expected [Account Login] but found [My Account---]
 	at pageObject.AccountsPage.verifyLoginIsSuccessfullInAccountPage(AccountsPage.java:16)
 	at framework.MavenFrameworkBatch5.LoginTest.loginWithValidEmailAndValidPassword(LoginTest.java:37)
-	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
-... Removed 31 stack frames</pre></div><a href='#' onClick='toggleBox("stack-trace1286771084", this, "Click to show all stack frames", "Click to hide stack frames")'>Click to show all stack frames</a>
-<div class='stack-trace' id='stack-trace1286771084'><pre>java.lang.AssertionError: expected [Account Login] but found [My Account---]
-	at org.testng.Assert.fail(Assert.java:111)
-	at org.testng.Assert.failNotEquals(Assert.java:1578)
-	at org.testng.Assert.assertEqualsImpl(Assert.java:150)
-	at org.testng.Assert.assertEquals(Assert.java:132)
-	at org.testng.Assert.assertEquals(Assert.java:656)
-	at org.testng.Assert.assertEquals(Assert.java:666)
+... Removed 31 stack frames</pre></div><a href='#' onClick='toggleBox("stack-trace1640832113", this, "Click to show all stack frames", "Click to hide stack frames")'>Click to show all stack frames</a>
+<div class='stack-trace' id='stack-trace1640832113'><pre>java.lang.AssertionError: expected [Account Login] but found [My Account---]
+	at org.testng.Assert.fail(Assert.java:93)
+	at org.testng.Assert.failNotEquals(Assert.java:512)
+	at org.testng.Assert.assertEqualsImpl(Assert.java:134)
+	at org.testng.Assert.assertEquals(Assert.java:115)
+	at org.testng.Assert.assertEquals(Assert.java:189)
+	at org.testng.Assert.assertEquals(Assert.java:199)
 	at pageObject.AccountsPage.verifyLoginIsSuccessfullInAccountPage(AccountsPage.java:16)
 	at framework.MavenFrameworkBatch5.LoginTest.loginWithValidEmailAndValidPassword(LoginTest.java:37)
-	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
-	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
-	at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
-	at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:686)
-	at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:230)
-	at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:63)
-	at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:992)
-	at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:203)
-	at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:154)
-	at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:134)
-	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
-	at org.testng.TestRunner.privateRun(TestRunner.java:739)
-	at org.testng.TestRunner.run(TestRunner.java:614)
-	at org.testng.SuiteRunner.runTest(SuiteRunner.java:421)
-	at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:413)
-	at org.testng.SuiteRunner.privateRun(SuiteRunner.java:373)
-	at org.testng.SuiteRunner.run(SuiteRunner.java:312)
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:77)
+	at java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:568)
+	at org.testng.internal.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:108)
+	at org.testng.internal.Invoker.invokeMethod(Invoker.java:661)
+	at org.testng.internal.Invoker.invokeTestMethod(Invoker.java:869)
+	at org.testng.internal.Invoker.invokeTestMethods(Invoker.java:1193)
+	at org.testng.internal.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:126)
+	at org.testng.internal.TestMethodWorker.run(TestMethodWorker.java:109)
+	at org.testng.TestRunner.privateRun(TestRunner.java:744)
+	at org.testng.TestRunner.run(TestRunner.java:602)
+	at org.testng.SuiteRunner.runTest(SuiteRunner.java:380)
+	at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:375)
+	at org.testng.SuiteRunner.privateRun(SuiteRunner.java:340)
+	at org.testng.SuiteRunner.run(SuiteRunner.java:289)
 	at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
-	at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)
-	at org.testng.TestNG.runSuitesSequentially(TestNG.java:1274)
-	at org.testng.TestNG.runSuitesLocally(TestNG.java:1208)
-	at org.testng.TestNG.runSuites(TestNG.java:1112)
-	at org.testng.TestNG.run(TestNG.java:1079)
+	at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:86)
+	at org.testng.TestNG.runSuitesSequentially(TestNG.java:1301)
+	at org.testng.TestNG.runSuitesLocally(TestNG.java:1226)
+	at org.testng.TestNG.runSuites(TestNG.java:1144)
+	at org.testng.TestNG.run(TestNG.java:1115)
 	at org.testng.remote.AbstractRemoteTestNG.run(AbstractRemoteTestNG.java:115)
-	at org.testng.remote.RemoteTestNG.initAndRun(RemoteTestNG.java:293)
-	at org.testng.remote.RemoteTestNG.main(RemoteTestNG.java:91)
+	at org.testng.remote.RemoteTestNG.initAndRun(RemoteTestNG.java:251)
+	at org.testng.remote.RemoteTestNG.main(RemoteTestNG.java:77)
 </pre></div></td>
 <td>0</td>
-<td>framework.MavenFrameworkBatch5.LoginTest@221a3fa4</td></tr>
+<td>framework.MavenFrameworkBatch5.LoginTest@6bf0219d</td></tr>
+<tr>
+<td title='framework.MavenFrameworkBatch5.RegisterTest.registerWithAllTheDetailAlongWithSubscriptionYes()'><b>registerWithAllTheDetailAlongWithSubscriptionYes</b><br>Test class: framework.MavenFrameworkBatch5.RegisterTest</td>
+<td><div><pre>java.lang.AssertionError: FAIL - Registration has been Failed - success message not displayed expected [Account Has Been Created!] but found [Your Account Has Been Created!]
+	at pageObject.RegisterPage.verifyRegistrationSuccessfulTextMessage(RegisterPage.java:62)
+	at framework.MavenFrameworkBatch5.RegisterTest.registerWithAllTheDetailAlongWithSubscriptionYes(RegisterTest.java:66)
+... Removed 30 stack frames</pre></div><a href='#' onClick='toggleBox("stack-trace890733699", this, "Click to show all stack frames", "Click to hide stack frames")'>Click to show all stack frames</a>
+<div class='stack-trace' id='stack-trace890733699'><pre>java.lang.AssertionError: FAIL - Registration has been Failed - success message not displayed expected [Account Has Been Created!] but found [Your Account Has Been Created!]
+	at org.testng.Assert.fail(Assert.java:93)
+	at org.testng.Assert.failNotEquals(Assert.java:512)
+	at org.testng.Assert.assertEqualsImpl(Assert.java:134)
+	at org.testng.Assert.assertEquals(Assert.java:115)
+	at org.testng.Assert.assertEquals(Assert.java:189)
+	at pageObject.RegisterPage.verifyRegistrationSuccessfulTextMessage(RegisterPage.java:62)
+	at framework.MavenFrameworkBatch5.RegisterTest.registerWithAllTheDetailAlongWithSubscriptionYes(RegisterTest.java:66)
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:77)
+	at java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:568)
+	at org.testng.internal.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:108)
+	at org.testng.internal.Invoker.invokeMethod(Invoker.java:661)
+	at org.testng.internal.Invoker.invokeTestMethod(Invoker.java:869)
+	at org.testng.internal.Invoker.invokeTestMethods(Invoker.java:1193)
+	at org.testng.internal.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:126)
+	at org.testng.internal.TestMethodWorker.run(TestMethodWorker.java:109)
+	at org.testng.TestRunner.privateRun(TestRunner.java:744)
+	at org.testng.TestRunner.run(TestRunner.java:602)
+	at org.testng.SuiteRunner.runTest(SuiteRunner.java:380)
+	at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:375)
+	at org.testng.SuiteRunner.privateRun(SuiteRunner.java:340)
+	at org.testng.SuiteRunner.run(SuiteRunner.java:289)
+	at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
+	at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:86)
+	at org.testng.TestNG.runSuitesSequentially(TestNG.java:1301)
+	at org.testng.TestNG.runSuitesLocally(TestNG.java:1226)
+	at org.testng.TestNG.runSuites(TestNG.java:1144)
+	at org.testng.TestNG.run(TestNG.java:1115)
+	at org.testng.remote.AbstractRemoteTestNG.run(AbstractRemoteTestNG.java:115)
+	at org.testng.remote.RemoteTestNG.initAndRun(RemoteTestNG.java:251)
+	at org.testng.remote.RemoteTestNG.main(RemoteTestNG.java:77)
+</pre></div></td>
+<td>1</td>
+<td>framework.MavenFrameworkBatch5.RegisterTest@3cc1435c</td></tr>
+<tr>
+<td title='framework.MavenFrameworkBatch5.RegisterTest.registerWithMandatoryDetail()'><b>registerWithMandatoryDetail</b><br>Test class: framework.MavenFrameworkBatch5.RegisterTest</td>
+<td><div><pre>java.lang.AssertionError: FAIL - Registration has been Failed - success message not displayed expected [Account Has Been Created!] but found [Your Account Has Been Created!]
+	at pageObject.RegisterPage.verifyRegistrationSuccessfulTextMessage(RegisterPage.java:62)
+	at framework.MavenFrameworkBatch5.RegisterTest.registerWithMandatoryDetail(RegisterTest.java:47)
+... Removed 30 stack frames</pre></div><a href='#' onClick='toggleBox("stack-trace755944228", this, "Click to show all stack frames", "Click to hide stack frames")'>Click to show all stack frames</a>
+<div class='stack-trace' id='stack-trace755944228'><pre>java.lang.AssertionError: FAIL - Registration has been Failed - success message not displayed expected [Account Has Been Created!] but found [Your Account Has Been Created!]
+	at org.testng.Assert.fail(Assert.java:93)
+	at org.testng.Assert.failNotEquals(Assert.java:512)
+	at org.testng.Assert.assertEqualsImpl(Assert.java:134)
+	at org.testng.Assert.assertEquals(Assert.java:115)
+	at org.testng.Assert.assertEquals(Assert.java:189)
+	at pageObject.RegisterPage.verifyRegistrationSuccessfulTextMessage(RegisterPage.java:62)
+	at framework.MavenFrameworkBatch5.RegisterTest.registerWithMandatoryDetail(RegisterTest.java:47)
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:77)
+	at java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:568)
+	at org.testng.internal.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:108)
+	at org.testng.internal.Invoker.invokeMethod(Invoker.java:661)
+	at org.testng.internal.Invoker.invokeTestMethod(Invoker.java:869)
+	at org.testng.internal.Invoker.invokeTestMethods(Invoker.java:1193)
+	at org.testng.internal.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:126)
+	at org.testng.internal.TestMethodWorker.run(TestMethodWorker.java:109)
+	at org.testng.TestRunner.privateRun(TestRunner.java:744)
+	at org.testng.TestRunner.run(TestRunner.java:602)
+	at org.testng.SuiteRunner.runTest(SuiteRunner.java:380)
+	at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:375)
+	at org.testng.SuiteRunner.privateRun(SuiteRunner.java:340)
+	at org.testng.SuiteRunner.run(SuiteRunner.java:289)
+	at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
+	at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:86)
+	at org.testng.TestNG.runSuitesSequentially(TestNG.java:1301)
+	at org.testng.TestNG.runSuitesLocally(TestNG.java:1226)
+	at org.testng.TestNG.runSuites(TestNG.java:1144)
+	at org.testng.TestNG.run(TestNG.java:1115)
+	at org.testng.remote.AbstractRemoteTestNG.run(AbstractRemoteTestNG.java:115)
+	at org.testng.remote.RemoteTestNG.initAndRun(RemoteTestNG.java:251)
+	at org.testng.remote.RemoteTestNG.main(RemoteTestNG.java:77)
+</pre></div></td>
+<td>1</td>
+<td>framework.MavenFrameworkBatch5.RegisterTest@3cc1435c</td></tr>
 </table><p>
 <table width='100%' border='1' class='invocation-passed'>
 <tr><td colspan='4' align='center'><b>PASSED TESTS</b></td></tr>
 <tr><td><b>Test method</b></td>
-<td><b>Attribute(s)</b></td>
 <td width="30%"><b>Exception</b></td>
 <td width="10%"><b>Time (seconds)</b></td>
 <td><b>Instance</b></td>
 </tr>
 <tr>
-<td title='framework.MavenFrameworkBatch5.RegisterTest.noFirstNameValidation()'><b>noFirstNameValidation</b><br>Test class: framework.MavenFrameworkBatch5.RegisterTest</td>
-<td></td>
-<td>1</td>
-<td>framework.MavenFrameworkBatch5.RegisterTest@7d9d0818</td></tr>
-<tr>
-<td title='framework.MavenFrameworkBatch5.LoginTest.loginWithValidEmailAndInvalidPassword()'><b>loginWithValidEmailAndInvalidPassword</b><br>Test class: framework.MavenFrameworkBatch5.LoginTest</td>
-<td></td>
-<td>1</td>
-<td>framework.MavenFrameworkBatch5.LoginTest@221a3fa4</td></tr>
-<tr>
-<td title='framework.MavenFrameworkBatch5.RegisterTest.registerWithoutProvidingAnyData()'><b>registerWithoutProvidingAnyData</b><br>Test class: framework.MavenFrameworkBatch5.RegisterTest</td>
-<td></td>
-<td>0</td>
-<td>framework.MavenFrameworkBatch5.RegisterTest@7d9d0818</td></tr>
-<tr>
 <td title='framework.MavenFrameworkBatch5.LoginTest.loginWithInvalidEmailAndInvalidPassword()'><b>loginWithInvalidEmailAndInvalidPassword</b><br>Test class: framework.MavenFrameworkBatch5.LoginTest</td>
 <td></td>
-<td>1</td>
-<td>framework.MavenFrameworkBatch5.LoginTest@221a3fa4</td></tr>
-<tr>
-<td title='framework.MavenFrameworkBatch5.SearchTest.searchInvalidProduct()'><b>searchInvalidProduct</b><br>Test class: framework.MavenFrameworkBatch5.SearchTest</td>
-<td></td>
-<td>1</td>
-<td>framework.MavenFrameworkBatch5.SearchTest@74d1dc36</td></tr>
-<tr>
-<td title='framework.MavenFrameworkBatch5.LoginTest.loginWithoutEmailAndPassword()'><b>loginWithoutEmailAndPassword</b><br>Test class: framework.MavenFrameworkBatch5.LoginTest</td>
-<td></td>
 <td>0</td>
-<td>framework.MavenFrameworkBatch5.LoginTest@221a3fa4</td></tr>
-<tr>
-<td title='framework.MavenFrameworkBatch5.SearchTest.searchWithValidProduct()'><b>searchWithValidProduct</b><br>Test class: framework.MavenFrameworkBatch5.SearchTest</td>
-<td></td>
-<td>1</td>
-<td>framework.MavenFrameworkBatch5.SearchTest@74d1dc36</td></tr>
+<td>framework.MavenFrameworkBatch5.LoginTest@6bf0219d</td></tr>
 <tr>
 <td title='framework.MavenFrameworkBatch5.LoginTest.loginWithInvalidEmailAndValidPassword()'><b>loginWithInvalidEmailAndValidPassword</b><br>Test class: framework.MavenFrameworkBatch5.LoginTest</td>
 <td></td>
+<td>0</td>
+<td>framework.MavenFrameworkBatch5.LoginTest@6bf0219d</td></tr>
+<tr>
+<td title='framework.MavenFrameworkBatch5.LoginTest.loginWithValidEmailAndInvalidPassword()'><b>loginWithValidEmailAndInvalidPassword</b><br>Test class: framework.MavenFrameworkBatch5.LoginTest</td>
+<td></td>
+<td>0</td>
+<td>framework.MavenFrameworkBatch5.LoginTest@6bf0219d</td></tr>
+<tr>
+<td title='framework.MavenFrameworkBatch5.LoginTest.loginWithoutEmailAndPassword()'><b>loginWithoutEmailAndPassword</b><br>Test class: framework.MavenFrameworkBatch5.LoginTest</td>
+<td></td>
 <td>1</td>
-<td>framework.MavenFrameworkBatch5.LoginTest@221a3fa4</td></tr>
+<td>framework.MavenFrameworkBatch5.LoginTest@6bf0219d</td></tr>
+<tr>
+<td title='framework.MavenFrameworkBatch5.RegisterTest.noFirstNameValidation()'><b>noFirstNameValidation</b><br>Test class: framework.MavenFrameworkBatch5.RegisterTest</td>
+<td></td>
+<td>1</td>
+<td>framework.MavenFrameworkBatch5.RegisterTest@3cc1435c</td></tr>
+<tr>
+<td title='framework.MavenFrameworkBatch5.RegisterTest.registerWithoutProvidingAnyData()'><b>registerWithoutProvidingAnyData</b><br>Test class: framework.MavenFrameworkBatch5.RegisterTest</td>
+<td></td>
+<td>1</td>
+<td>framework.MavenFrameworkBatch5.RegisterTest@3cc1435c</td></tr>
+<tr>
+<td title='framework.MavenFrameworkBatch5.SearchTest.searchInvalidProduct()'><b>searchInvalidProduct</b><br>Test class: framework.MavenFrameworkBatch5.SearchTest</td>
+<td></td>
+<td>0</td>
+<td>framework.MavenFrameworkBatch5.SearchTest@236e3f4e</td></tr>
+<tr>
+<td title='framework.MavenFrameworkBatch5.SearchTest.searchWithValidProduct()'><b>searchWithValidProduct</b><br>Test class: framework.MavenFrameworkBatch5.SearchTest</td>
+<td></td>
+<td>0</td>
+<td>framework.MavenFrameworkBatch5.SearchTest@236e3f4e</td></tr>
+<tr>
+<td title='framework.MavenFrameworkBatch5.SearchTest.searchWithoutProvidingAnyProduct()'><b>searchWithoutProvidingAnyProduct</b><br>Test class: framework.MavenFrameworkBatch5.SearchTest</td>
+<td></td>
+<td>0</td>
+<td>framework.MavenFrameworkBatch5.SearchTest@236e3f4e</td></tr>
 </table><p>
 </body>
 </html>
