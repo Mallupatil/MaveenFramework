@@ -35,9 +35,9 @@ public class RegisterTest extends Base{
 	public void registerWithMandatoryDetail() throws InterruptedException {
 		
 		RegisterPage regP = new RegisterPage(driver);
-		regP.enterFirstName("Sumit");
+		regP.enterFirstName("patil");
 		regP.enterLastName("TV");
-		regP.enterEmail("sumittv"+Utility.randomNum()+"@gmail.com");
+		regP.enterEmail("patiltv"+Utility.randomNum()+"@gmail.com");
 		regP.enterTelephone("1234567890");
 		regP.enterPassword("Password@123");
 		regP.enterConfirmPassword("Password@123");
@@ -52,9 +52,9 @@ public class RegisterTest extends Base{
 	public void registerWithAllTheDetailAlongWithSubscriptionYes() {
 		
 		RegisterPage regP = new RegisterPage(driver);
-		regP.enterFirstName("Manoj");
-		regP.enterLastName("GR");
-		regP.enterEmail("manojgr"+Utility.randomNum()+"@gmail.com");
+		regP.enterFirstName("Patil");
+		regP.enterLastName("MN");
+		regP.enterEmail("mn"+Utility.randomNum()+"@gmail.com");
 		regP.enterTelephone("1234567890");
 		regP.enterPassword("Password@123");
 		regP.enterConfirmPassword("Password@123");

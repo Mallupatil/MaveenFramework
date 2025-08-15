@@ -30,6 +30,7 @@ public class SearchPage {
 		}
 	}
 	
+	
 	public void verifyNoProductFoundText() {
 		String productNotFoundText = driver.findElement(By.xpath("//p[text()='There is no product that matches the search criteria.']")).getText();
 		if(productNotFoundText.contains("There is no product")) {

@@ -50,7 +50,7 @@ public class RegisterPage {
 	
 	public void verifyRegistrationSuccessfulTextMessage() {
 		String actualRegSuccessText = driver.findElement(By.xpath("//h1[text()='Your Account Has Been Created!']")).getText();
-		String expectedRegSuccessText = "Account Has Been Created!";
+		String expectedRegSuccessText = "Your Account Has Been Created!";
 		if(actualRegSuccessText.contains(expectedRegSuccessText)) {
 			System.out.println("PASS - Registration is Successfull");
 		}
