@@ -42,8 +42,7 @@ public class RegisterTest extends Base{
 		regP.enterPassword("Password@123");
 		regP.enterConfirmPassword("Password@123");
 		regP.selectPrivacyPolicy();
-		regP.clickOnContinueButton();
-		
+		regP.clickOnContinueButton();	
 		regP.verifyRegistrationSuccessfulTextMessage();	
 	}
 	
@@ -58,11 +57,9 @@ public class RegisterTest extends Base{
 		regP.enterTelephone("1234567890");
 		regP.enterPassword("Password@123");
 		regP.enterConfirmPassword("Password@123");
-		
 		regP.selectNewsLetterSubscription_Yes();
 		regP.selectPrivacyPolicy();
 		regP.clickOnContinueButton();
-		
 		regP.verifyRegistrationSuccessfulTextMessage();		
 	}
 	

@@ -8,9 +8,8 @@
    </listeners>
    <test name="Test">
     <classes>
-      <class name="framework.MavenFrameworkBatch5.SearchTest"/>
-      <class name="framework.MavenFrameworkBatch5.RegisterTest"/>
       <class name="framework.MavenFrameworkBatch5.LoginTest"/>   
+      <class name="framework.MavenFrameworkBatch5.AddressBook"/>
     </classes>
   </test> <!-- Test -->
 </suite> <!-- Suite -->

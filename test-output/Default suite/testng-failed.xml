@@ -3,17 +3,12 @@
 <suite name="Failed suite [Default suite]" guice-stage="DEVELOPMENT">
   <test name="Default test(failed)">
     <classes>
-      <class name="framework.MavenFrameworkBatch5.LoginTest">
+      <class name="framework.MavenFrameworkBatch5.AddressBook">
         <methods>
+          <include name="addnewaddressDetails"/>
           <include name="setUp"/>
-          <include name="loginWithInvalidEmailAndValidPassword"/>
-          <include name="loginWithoutEmailAndPassword"/>
-          <include name="loginWithValidEmailAndValidPassword"/>
-          <include name="loginWithInvalidEmailAndInvalidPassword"/>
-          <include name="loginWithValidEmailAndInvalidPassword"/>
-          <include name="tearDown"/>
         </methods>
-      </class> <!-- framework.MavenFrameworkBatch5.LoginTest -->
+      </class> <!-- framework.MavenFrameworkBatch5.AddressBook -->
     </classes>
   </test> <!-- Default test(failed) -->
 </suite> <!-- Failed suite [Default suite] -->

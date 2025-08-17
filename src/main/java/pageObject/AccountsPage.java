@@ -13,7 +13,8 @@ public class AccountsPage {
 	public void verifyLoginIsSuccessfullInAccountPage() {
 		String expectedPageTitle = "My Account";
 		String actualPageTitle = driver.getTitle();
-		Assert.assertEquals(expectedPageTitle, actualPageTitle);
+		//System.out.println(driver.getTitle());
+		Assert.assertEquals(expectedPageTitle,actualPageTitle);
 		System.out.println("PASS");	
 	}
 	

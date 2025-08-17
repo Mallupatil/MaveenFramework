@@ -32,4 +32,10 @@ public class HomePage{
 	public void selectRegisterOption() {
 		driver.findElement(By.linkText("Register")).click();
 	}
+	public void selectaddressbook() throws Exception
+	{
+		driver.findElement(By.xpath("//a[text()='Address Book']")).click();
+		Thread.sleep(3000);
+		driver.findElement(By.xpath("//a[text()='New Address']")).click();
+	}
 }

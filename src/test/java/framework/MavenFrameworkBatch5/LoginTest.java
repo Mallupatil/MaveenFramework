@@ -11,10 +11,17 @@ import pageObject.AccountsPage;
 import pageObject.HomePage;
 import pageObject.LoginPage;
 
-public class LoginTest extends Base { //child
+public class  LoginTest extends Base { //child
 
-	public WebDriver driver; //global variable declaration
+	WebDriver driver; //global variable declaration
 	
+	public LoginTest(WebDriver driver2) {
+		this.driver=driver2;
+		// TODO Auto-generated constructor stub
+	}
+
+	
+
 	@BeforeMethod
 	public void setUp() {
 		driver = initializeBrowserAndLaunchApplication();
@@ -25,13 +32,12 @@ public class LoginTest extends Base { //child
 	}
 	
 	@Test(priority = 1)
+	
 	public void loginWithValidEmailAndValidPassword() {
 		LoginPage loginP = new LoginPage(driver);
-		
 		loginP.enterEmail(prop.getProperty("validEmail"));	
 		loginP.enterPassword(prop.getProperty("validPassword"));
 		loginP.clickOnLoginButton();
-		
 		//Assert.fail();
 		AccountsPage accP = new AccountsPage(driver);
 		accP.verifyLoginIsSuccessfullInAccountPage();		
@@ -40,7 +46,6 @@ public class LoginTest extends Base { //child
 	@Test(priority = 2)
 	public void loginWithValidEmailAndInvalidPassword() {
 		LoginPage loginP = new LoginPage(driver);
-		
 		loginP.enterEmail(prop.getProperty("validEmail"));
 		loginP.enterPassword(prop.getProperty("invalidPassword"));
 		loginP.clickOnLoginButton();
@@ -51,7 +56,6 @@ public class LoginTest extends Base { //child
 	@Test(priority = 3)
 	public void loginWithInvalidEmailAndValidPassword() {
 		LoginPage loginP = new LoginPage(driver);
-		
 		loginP.enterEmail(prop.getProperty("invlaidEmail"));
 		loginP.enterPassword(prop.getProperty("validPassword"));
 		loginP.clickOnLoginButton();
@@ -61,7 +65,6 @@ public class LoginTest extends Base { //child
 	@Test(priority = 4)
 	public void loginWithInvalidEmailAndInvalidPassword() {
 		LoginPage loginP = new LoginPage(driver);
-		
 		loginP.enterEmail(prop.getProperty("invlaidEmail"));
 		loginP.enterPassword(prop.getProperty("invalidPassword"));
 		loginP.clickOnLoginButton();
@@ -71,7 +74,6 @@ public class LoginTest extends Base { //child
 	@Test(priority = 5)
 	public void loginWithoutEmailAndPassword() {
 		LoginPage loginP = new LoginPage(driver);
-		
 		loginP.clickOnLoginButton();
 		loginP.verifyLoginErrorMessage();
 	}
